@@ -29,6 +29,8 @@ maintainers = [
 license = { file = "LICENSE" }
 dependencies = [
   "bam-masterdata>=0.18.0",
+  "pandas",
+  "openpyxl",
 ]
 
 [project.urls]
