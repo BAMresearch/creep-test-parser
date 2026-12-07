@@ -2,7 +2,7 @@ import re
 from abc import ABC, abstractmethod
 
 import pandas as pd
-from bam_masterdata.datamodel.object_types import ExperimentalStep
+from bam_masterdata.datamodel.v0.object_types import ExperimentalStep
 from bam_masterdata.metadata.entities import CollectionType
 from bam_masterdata.parsing import AbstractParser
 
@@ -61,7 +61,7 @@ class CreepTestParser(AbstractParser):
             "Test ID": "code",
         }
 
-    # the object types of this case do not exist yet in bam_masterdata.datamodel.object_types
+    # the object types of this case do not exist yet in bam_masterdata.datamodel.v0.object_types
     def parse(self, files: list[str], collection: CollectionType, logger) -> None:
         for file in files:
             if not file.endswith(".xlsx"):
